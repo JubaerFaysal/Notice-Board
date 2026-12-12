@@ -8,18 +8,12 @@ part of 'debug_flags.dart';
 
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
-/// Debug switches for demoing the error, rollback and empty states.
-/// The two "fail" flags are one-shot: reading them clears them.
 
 @ProviderFor(DebugFlags)
 final debugFlagsProvider = DebugFlagsProvider._();
 
-/// Debug switches for demoing the error, rollback and empty states.
-/// The two "fail" flags are one-shot: reading them clears them.
 final class DebugFlagsProvider
     extends $NotifierProvider<DebugFlags, DebugFlagsState> {
-  /// Debug switches for demoing the error, rollback and empty states.
-  /// The two "fail" flags are one-shot: reading them clears them.
   DebugFlagsProvider._()
     : super(
         from: null,
@@ -48,9 +42,6 @@ final class DebugFlagsProvider
 }
 
 String _$debugFlagsHash() => r'073c5237081a6a47e59601dc5064ceb1aae97c57';
-
-/// Debug switches for demoing the error, rollback and empty states.
-/// The two "fail" flags are one-shot: reading them clears them.
 
 abstract class _$DebugFlags extends $Notifier<DebugFlagsState> {
   DebugFlagsState build();

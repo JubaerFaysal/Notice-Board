@@ -8,14 +8,9 @@ part of 'notice_repository.dart';
 
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
-/// Overridden in main.dart with the real implementation, so presentation
-/// never imports the data layer.
 
 @ProviderFor(noticeRepository)
 final noticeRepositoryProvider = NoticeRepositoryProvider._();
-
-/// Overridden in main.dart with the real implementation, so presentation
-/// never imports the data layer.
 
 final class NoticeRepositoryProvider
     extends
@@ -25,8 +20,6 @@ final class NoticeRepositoryProvider
           NoticeRepository
         >
     with $Provider<NoticeRepository> {
-  /// Overridden in main.dart with the real implementation, so presentation
-  /// never imports the data layer.
   NoticeRepositoryProvider._()
     : super(
         from: null,

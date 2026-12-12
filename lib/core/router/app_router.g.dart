@@ -8,17 +8,13 @@ part of 'app_router.dart';
 
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
-/// One route only: a notice opens in place, there is no detail screen.
 
 @ProviderFor(appRouter)
 final appRouterProvider = AppRouterProvider._();
 
-/// One route only: a notice opens in place, there is no detail screen.
-
 final class AppRouterProvider
     extends $FunctionalProvider<GoRouter, GoRouter, GoRouter>
     with $Provider<GoRouter> {
-  /// One route only: a notice opens in place, there is no detail screen.
   AppRouterProvider._()
     : super(
         from: null,
@@ -52,4 +48,4 @@ final class AppRouterProvider
   }
 }
 
-String _$appRouterHash() => r'e9a92fd7bc7ad5514ad2cf0e83335a45c004ef36';
+String _$appRouterHash() => r'38728562c25bc046a31564372350ba90ce7435c1';

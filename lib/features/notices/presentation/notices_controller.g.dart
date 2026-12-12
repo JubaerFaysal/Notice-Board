@@ -8,18 +8,12 @@ part of 'notices_controller.dart';
 
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
-/// Holds the fetched notices and the optimistic read updates.
-/// Invalidating the provider refetches (Retry and pull to refresh).
 
 @ProviderFor(NoticesController)
 final noticesControllerProvider = NoticesControllerProvider._();
 
-/// Holds the fetched notices and the optimistic read updates.
-/// Invalidating the provider refetches (Retry and pull to refresh).
 final class NoticesControllerProvider
     extends $AsyncNotifierProvider<NoticesController, List<Notice>> {
-  /// Holds the fetched notices and the optimistic read updates.
-  /// Invalidating the provider refetches (Retry and pull to refresh).
   NoticesControllerProvider._()
     : super(
         from: null,
@@ -40,9 +34,6 @@ final class NoticesControllerProvider
 }
 
 String _$noticesControllerHash() => r'6ef8c21e3acd5e0994f41b1cb745861d15ee878a';
-
-/// Holds the fetched notices and the optimistic read updates.
-/// Invalidating the provider refetches (Retry and pull to refresh).
 
 abstract class _$NoticesController extends $AsyncNotifier<List<Notice>> {
   FutureOr<List<Notice>> build();

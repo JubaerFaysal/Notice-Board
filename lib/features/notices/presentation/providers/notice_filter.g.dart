@@ -61,15 +61,11 @@ abstract class _$NoticeFilterState extends $Notifier<NoticeFilter> {
   }
 }
 
-/// null means every category.
-
 @ProviderFor(CategoryFilterState)
 final categoryFilterStateProvider = CategoryFilterStateProvider._();
 
-/// null means every category.
 final class CategoryFilterStateProvider
     extends $NotifierProvider<CategoryFilterState, NoticeCategory?> {
-  /// null means every category.
   CategoryFilterStateProvider._()
     : super(
         from: null,
@@ -100,8 +96,6 @@ final class CategoryFilterStateProvider
 String _$categoryFilterStateHash() =>
     r'0bde6fb989cc8a303cfc0f9ae789522ca37964ff';
 
-/// null means every category.
-
 abstract class _$CategoryFilterState extends $Notifier<NoticeCategory?> {
   NoticeCategory? build();
   @$mustCallSuper
@@ -120,19 +114,11 @@ abstract class _$CategoryFilterState extends $Notifier<NoticeCategory?> {
   }
 }
 
-/// Derived from the same list the cards read, so the badge changes in the
-/// same frame as a card.
-
 @ProviderFor(unreadCount)
 final unreadCountProvider = UnreadCountProvider._();
 
-/// Derived from the same list the cards read, so the badge changes in the
-/// same frame as a card.
-
 final class UnreadCountProvider extends $FunctionalProvider<int, int, int>
     with $Provider<int> {
-  /// Derived from the same list the cards read, so the badge changes in the
-  /// same frame as a card.
   UnreadCountProvider._()
     : super(
         from: null,
@@ -168,17 +154,12 @@ final class UnreadCountProvider extends $FunctionalProvider<int, int, int>
 
 String _$unreadCountHash() => r'bf6c6a97b1a4ce6aecc9eaeb83e0d609c7a83a1e';
 
-/// Newest first, with the chosen filter applied on the device.
-
 @ProviderFor(visibleNotices)
 final visibleNoticesProvider = VisibleNoticesProvider._();
-
-/// Newest first, with the chosen filter applied on the device.
 
 final class VisibleNoticesProvider
     extends $FunctionalProvider<List<Notice>, List<Notice>, List<Notice>>
     with $Provider<List<Notice>> {
-  /// Newest first, with the chosen filter applied on the device.
   VisibleNoticesProvider._()
     : super(
         from: null,

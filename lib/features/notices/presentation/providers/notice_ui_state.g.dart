@@ -8,15 +8,12 @@ part of 'notice_ui_state.dart';
 
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
-/// Which cards are open. Kept here (not in the card) so it survives scrolling.
 
 @ProviderFor(ExpandedNotices)
 final expandedNoticesProvider = ExpandedNoticesProvider._();
 
-/// Which cards are open. Kept here (not in the card) so it survives scrolling.
 final class ExpandedNoticesProvider
     extends $NotifierProvider<ExpandedNotices, Set<String>> {
-  /// Which cards are open. Kept here (not in the card) so it survives scrolling.
   ExpandedNoticesProvider._()
     : super(
         from: null,
@@ -46,8 +43,6 @@ final class ExpandedNoticesProvider
 
 String _$expandedNoticesHash() => r'ee48d059e72c1d516ef628ee33acd45ec4dce112';
 
-/// Which cards are open. Kept here (not in the card) so it survives scrolling.
-
 abstract class _$ExpandedNotices extends $Notifier<Set<String>> {
   Set<String> build();
   @$mustCallSuper
@@ -66,21 +61,11 @@ abstract class _$ExpandedNotices extends $Notifier<Set<String>> {
   }
 }
 
-/// Notices opened during this session. While the Unread filter is on they
-/// stay visible, so a card does not vanish under your finger. Cleared on
-/// refresh and when the filter changes.
-
 @ProviderFor(RecentlyRead)
 final recentlyReadProvider = RecentlyReadProvider._();
 
-/// Notices opened during this session. While the Unread filter is on they
-/// stay visible, so a card does not vanish under your finger. Cleared on
-/// refresh and when the filter changes.
 final class RecentlyReadProvider
     extends $NotifierProvider<RecentlyRead, Set<String>> {
-  /// Notices opened during this session. While the Unread filter is on they
-  /// stay visible, so a card does not vanish under your finger. Cleared on
-  /// refresh and when the filter changes.
   RecentlyReadProvider._()
     : super(
         from: null,
@@ -110,10 +95,6 @@ final class RecentlyReadProvider
 
 String _$recentlyReadHash() => r'bb45b58c77409bd4f2e731641050c902abb221e4';
 
-/// Notices opened during this session. While the Unread filter is on they
-/// stay visible, so a card does not vanish under your finger. Cleared on
-/// refresh and when the filter changes.
-
 abstract class _$RecentlyRead extends $Notifier<Set<String>> {
   Set<String> build();
   @$mustCallSuper
@@ -132,15 +113,11 @@ abstract class _$RecentlyRead extends $Notifier<Set<String>> {
   }
 }
 
-/// True while "Mark all read" is saving, so its button can be disabled.
-
 @ProviderFor(MarkAllInFlight)
 final markAllInFlightProvider = MarkAllInFlightProvider._();
 
-/// True while "Mark all read" is saving, so its button can be disabled.
 final class MarkAllInFlightProvider
     extends $NotifierProvider<MarkAllInFlight, bool> {
-  /// True while "Mark all read" is saving, so its button can be disabled.
   MarkAllInFlightProvider._()
     : super(
         from: null,
@@ -170,8 +147,6 @@ final class MarkAllInFlightProvider
 
 String _$markAllInFlightHash() => r'043cf9586672a792c0d88cfeb5377e13f31d6c6e';
 
-/// True while "Mark all read" is saving, so its button can be disabled.
-
 abstract class _$MarkAllInFlight extends $Notifier<bool> {
   bool build();
   @$mustCallSuper
@@ -190,15 +165,11 @@ abstract class _$MarkAllInFlight extends $Notifier<bool> {
   }
 }
 
-/// Each failure is a new event object, so the screen's listener always fires.
-
 @ProviderFor(SaveFailure)
 final saveFailureProvider = SaveFailureProvider._();
 
-/// Each failure is a new event object, so the screen's listener always fires.
 final class SaveFailureProvider
     extends $NotifierProvider<SaveFailure, SaveFailureEvent?> {
-  /// Each failure is a new event object, so the screen's listener always fires.
   SaveFailureProvider._()
     : super(
         from: null,
@@ -227,8 +198,6 @@ final class SaveFailureProvider
 }
 
 String _$saveFailureHash() => r'650e0bba1621fb2c1f1c456d93e05f27ec7d3ba4';
-
-/// Each failure is a new event object, so the screen's listener always fires.
 
 abstract class _$SaveFailure extends $Notifier<SaveFailureEvent?> {
   SaveFailureEvent? build();

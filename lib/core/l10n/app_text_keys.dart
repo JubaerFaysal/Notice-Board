@@ -41,4 +41,5 @@ abstract final class AppTextKeys {
   static const attachmentTitle = 'attachment_title';
   static const copyLink = 'copy_link';
   static const close = 'close';
+  static const splashTagline = 'splash_tagline';
 }

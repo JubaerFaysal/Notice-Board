@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:ten_minute_school/core/l10n/app_text_keys.dart';
 import 'package:ten_minute_school/core/theme/app_spacing.dart';
+import 'package:ten_minute_school/features/notices/presentation/notices_controller.dart';
 import 'package:ten_minute_school/features/notices/presentation/providers/notice_filter.dart';
 
 class NoticesSummaryRow extends ConsumerWidget {
@@ -10,6 +11,9 @@ class NoticesSummaryRow extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    if (!ref.watch(noticesControllerProvider).hasValue) {
+      return const SizedBox.shrink();
+    }
     final shown = ref.watch(visibleNoticesProvider).length;
     final filter = ref.watch(noticeFilterStateProvider);
     final spacing = context.spacing;

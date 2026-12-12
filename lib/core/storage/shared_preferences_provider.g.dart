@@ -8,14 +8,9 @@ part of 'shared_preferences_provider.dart';
 
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
-/// Overridden in main.dart with the real instance, so the rest of the app can
-/// read preferences synchronously.
 
 @ProviderFor(sharedPreferences)
 final sharedPreferencesProvider = SharedPreferencesProvider._();
-
-/// Overridden in main.dart with the real instance, so the rest of the app can
-/// read preferences synchronously.
 
 final class SharedPreferencesProvider
     extends
@@ -25,8 +20,6 @@ final class SharedPreferencesProvider
           SharedPreferences
         >
     with $Provider<SharedPreferences> {
-  /// Overridden in main.dart with the real instance, so the rest of the app can
-  /// read preferences synchronously.
   SharedPreferencesProvider._()
     : super(
         from: null,
