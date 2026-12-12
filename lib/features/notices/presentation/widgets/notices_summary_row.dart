@@ -11,7 +11,8 @@ class NoticesSummaryRow extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    if (!ref.watch(noticesControllerProvider).hasValue) {
+    final state = ref.watch(noticesControllerProvider);
+    if (!state.hasValue || state.isLoading || state.hasError) {
       return const SizedBox.shrink();
     }
     final shown = ref.watch(visibleNoticesProvider).length;
