@@ -2,8 +2,6 @@
 
 A Flutter notice board for students: browse notices, filter them, and mark them as read, with a fast, optimistic UI that copes with a slow or failing network. It ships in English and Bangla, in light and dark mode.
 
-Built as the Ten Minute School take-home assignment.
-
 | Splash | Loading | Notices | Bangla | Dark + Bangla |
 | :---: | :---: | :---: | :---: | :---: |
 | <img src="docs/screenshots/01-splash.png" width="170"> | <img src="docs/screenshots/02-loading.png" width="170"> | <img src="docs/screenshots/03-list.png" width="170"> | <img src="docs/screenshots/04-bangla.png" width="170"> | <img src="docs/screenshots/05-dark-bangla.png" width="170"> |
